@@ -6,7 +6,7 @@ Ask your AI assistant for a QR code and get a file you can print. One address, n
 https://mcp.pagetag.ai/mcp
 ```
 
-Made by [Pagetag](https://pagetag.ai): QR codes and NFC tags that open a page you can edit after printing.
+Made by [Pagetag](https://pagetag.ai): QR codes and NFC tags that open a page you can edit after printing, such as pet tags, rental guides and tap-to-share cards. This server only makes static codes.
 
 ## Add it
 
