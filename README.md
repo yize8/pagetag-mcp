@@ -1,5 +1,7 @@
 # Pagetag MCP server
 
+[![mcptry](https://mcptry.com/badge/ai.pagetag/qr)](https://mcptry.com/servers/ai.pagetag/qr)
+
 Ask your AI assistant for a QR code and get a file you can print. One address, no key, no sign-up:
 
 ```
