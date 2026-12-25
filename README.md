@@ -55,6 +55,10 @@ All three only read: nothing is created on a server and nothing is stored.
 - **Privacy.** The server draws the code and sends it back. It keeps no copy of what is in the code. See the [privacy policy](https://pagetag.ai/privacy).
 - **Protocol.** Streamable HTTP, one JSON answer per POST, no session. Answers MCP 2026-07-28 requests and the `initialize` handshake of earlier versions.
 
+## Problems and questions
+
+Something not working, or a question about the server? [Open an issue](https://github.com/yize8/pagetag-mcp/issues) or email [hello@pagetag.ai](mailto:hello@pagetag.ai). Tell us which app you use and what you asked for.
+
 Docs: <https://pagetag.ai/mcp> · Without MCP, the same codes come from one URL: <https://pagetag.ai/qr-api>
 
 Name in the MCP Registry: `ai.pagetag/qr`
